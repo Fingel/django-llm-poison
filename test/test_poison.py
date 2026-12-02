@@ -1,8 +1,8 @@
 import pytest
 from django.template.loader import render_to_string
 
-from django_llm_poison.models import MarkovModel
 from django_llm_poison.markov import build_model_for_content
+from django_llm_poison.models import MarkovModel
 from django_llm_poison.templatetags.poison import request_from_bot
 
 

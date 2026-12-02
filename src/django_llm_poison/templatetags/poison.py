@@ -1,7 +1,9 @@
-from django import template
 import logging
-from django_llm_poison.markov import poisoned_string
+
+from django import template
+
 from django_llm_poison.agents import AGENTS
+from django_llm_poison.markov import poisoned_string
 
 register = template.Library()
 logger = logging.getLogger(__name__)

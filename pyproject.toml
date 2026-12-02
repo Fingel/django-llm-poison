@@ -1,6 +1,6 @@
 [project]
 name = "django-llm-poison"
-version = "0.2.6"
+version = "0.2.7"
 description = "Serves markov chains to LLM bots."
 readme = "README.md"
 authors = [{ name = "Austin Riba", email = "austin@m51.io" }]
@@ -16,3 +16,7 @@ dev = ["django-stubs>=5.1.1", "pytest>=8.3.4", "pytest-django>=4.9.0"]
 
 [tool.pytest.ini_options]
 DJANGO_SETTINGS_MODULE = "poison_test.settings"
+
+[tool.ruff]
+extend-exclude = ["migrations"]
+lint.ignore = ["BLE001"]
